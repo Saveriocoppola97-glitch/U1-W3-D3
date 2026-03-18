@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  color: white;
+}
+h1 {
+  margin-bottom: 0.3em;
+  margin-top: 1em;
+  text-transform: uppercase;
+}
+main > div {
+  text-align: center;
+  background-color: #221b1a;
+  width: 40%;
+  margin: 10% auto;
+  border-radius: 20px;
+  border: 2px solid blue;
+}
+#task-list {
+  font-size: 2em;
+}
+article-main {
+  padding: 2em;
+}
+button {
+  border-radius: 7px;
+  padding: 0.5em;
+  background-color: #2752e5;
+  font-family: cursive;
+  font-weight: bold;
+}
+#textobj {
+  height: 2.8em;
+  border-radius: 7px;
+  width: 15em;
+}
+#article {
+  padding: 0;
+  border: 1px solid white;
+  border-radius: 10px;
+  text-align: left;
+}
+#saved-obj {
+  margin: 2em auto;
+  text-align: center;
+  width: 80%;
+  border: 1px solid white;
+  border-radius: 10px;
+}
+p {
+  font-size: 1.4em;
+  font-family: cursive;
+  font-weight: bold;
+  display: inline;
+  padding-left: 1em;
+}
+.card {
+  border-bottom: 1px solid white;
+}
+.singlebutton {
+  text-align: right;
+}
